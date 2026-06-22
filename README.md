@@ -108,13 +108,6 @@ copy the example files to `.env` and fill in your own credentials locally. Requi
 | `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASS` | Nodemailer (optional — emails are skipped if unset) |
 | `ADMIN_NAME` / `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Used once by `npm run seed` to create the admin account |
 
-## 👤 Default Login Details
-After running `npm run seed` with the example `.env` values:
-
-- **Admin:** `admin@ironfuel.com` / `Admin@12345` (login at `/admin/login`)
-- **Customer:** register a new account from `/register`
-
-⚠️ Change the default admin password immediately in a real deployment.
 
 ---
 
