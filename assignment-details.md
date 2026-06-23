@@ -5,7 +5,7 @@
 | Student Name | Premananthan Thanoyan |
 | Student ID | Uki/Stu/014 |
 | Selected E-Commerce Theme | Online Gym / Fitness Supplement Store — **IronFuel Nutrition** |
-| GitHub Repository Link |  |
+| GitHub Repository Link | https://github.com/ThanoyanHub/ironfuel |
 | Live Demo Link (if available) |  |
 | Submission Date & Time | 22/06/2026 |
 
