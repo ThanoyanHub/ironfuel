@@ -16,6 +16,7 @@ const getTransporter = () =>
   });
 
 // Sends the contact form message to the store's support inbox.
+
 const sendContactMail = async ({ name, email, message }) => {
   if (!isMailConfigured()) {
     console.log("SMTP not configured - skipping contact mail send");
